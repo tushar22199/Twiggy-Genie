@@ -1,7 +1,7 @@
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
 import {randomBytes, scryptSync, timingSafeEqual, createHash} from 'node:crypto';
-const data=n=>JSON.parse(readFileSync(new URL(`../data/${n}.json`,import.meta.url)));
+const data=n=>JSON.parse(readFileSync(new URL(`./${n}.json`,import.meta.url)));
 export const restaurants=data('restaurants'), dishes=data('dishes');
 const R=new Map(restaurants.map(r=>[r.id,r])), D=new Map(dishes.map(d=>[d.id,d]));
 export const db=new DatabaseSync(process.env.DB_PATH||'./twiggy.sqlite');
