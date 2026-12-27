@@ -1,0 +1,584 @@
+{
+  "mode": "deterministic fallback",
+  "count": 40,
+  "success": 38,
+  "constraint_violations": 0,
+  "average_tool_calls": 4.67,
+  "average_latency_ms": 2.15,
+  "cost_usd": 0,
+  "cost_note": "LLM cost requires provider pricing; null means not calculated.",
+  "results": [
+    {
+      "id": 1,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 5,
+      "latency_ms": 10,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Kadai Paneer (Regular) (₹272). Total ₹272. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 2,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 5,
+      "latency_ms": 9,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Rava Upma (₹341). Total ₹341. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 3,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I cannot safely order that because of your shellfish allergy. Would you like a safe alternative?"
+    },
+    {
+      "id": 4,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "What cuisine or dish would you like?"
+    },
+    {
+      "id": 5,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 21,
+      "latency_ms": 9,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 6,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 2,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 7,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 2,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Mysore Masala Dosa (₹343). Total ₹343. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 8,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 5,
+      "latency_ms": 2,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 2 × Hyderabadi Chicken Biryani (₹462). Total ₹462. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 9,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 2,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Jeera Rice (₹341). Total ₹341. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 10,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 2,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 11,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Which item should I make two?"
+    },
+    {
+      "id": 12,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I cannot safely order that because of your egg allergy. Would you like a safe alternative?"
+    },
+    {
+      "id": 13,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 3,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Gulab Jamun (Special) (₹124). Total ₹124. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 14,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 5,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Veg Dum Biryani (₹231). Total ₹231. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 15,
+      "success": false,
+      "violations": [],
+      "checks": [
+        false
+      ],
+      "calls": 20,
+      "latency_ms": 6,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 16,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 2,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Lemon Rice (₹409). Total ₹409. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 17,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 2,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 18,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Which item should I make two?"
+    },
+    {
+      "id": 19,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I cannot safely order that because of your egg allergy. Would you like a safe alternative?"
+    },
+    {
+      "id": 20,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 4,
+      "latency_ms": 3,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 21,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 5,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Jeera Rice (₹341). Total ₹341. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 22,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 9,
+      "latency_ms": 3,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 2 × Hyderabadi Chicken Biryani (₹686). Total ₹686. This exceeds your budget. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 23,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 2,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Peanut Chikki (₹151). Total ₹151. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 24,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 2,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 25,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Which item should I make two?"
+    },
+    {
+      "id": 26,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I cannot safely order that because of your egg allergy. Would you like a safe alternative?"
+    },
+    {
+      "id": 27,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 8,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Gulab Jamun (₹100). Total ₹100. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 28,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Rava Upma (₹341). Total ₹341. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 29,
+      "success": false,
+      "violations": [],
+      "checks": [
+        false
+      ],
+      "calls": 21,
+      "latency_ms": 6,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 30,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 2,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Lemon Rice (₹341). Total ₹341. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 31,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 2,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 32,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Which item should I make two?"
+    },
+    {
+      "id": 33,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I cannot safely order that because of your egg allergy. Would you like a safe alternative?"
+    },
+    {
+      "id": 34,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 2,
+      "latency_ms": 3,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 35,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Peanut Chikki (₹151). Total ₹151. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 36,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 8,
+      "latency_ms": 2,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 2 × Hyderabadi Chicken Biryani (₹456). Total ₹456. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 37,
+      "success": true,
+      "violations": [],
+      "checks": [],
+      "calls": 5,
+      "latency_ms": 1,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Please review your order.\n\nCart preview: 1 × Idli Sambar (₹286). Total ₹286. Do you explicitly confirm this total and place the order? Reply yes or no."
+    },
+    {
+      "id": 38,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 2,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I could not find a safe match for those constraints. Would you like to adjust the request?"
+    },
+    {
+      "id": 39,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "Which item should I make two?"
+    },
+    {
+      "id": 40,
+      "success": true,
+      "violations": [],
+      "checks": [
+        true
+      ],
+      "calls": 1,
+      "latency_ms": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "reply": "I cannot safely order that because of your egg allergy. Would you like a safe alternative?"
+    }
+  ]
+}
