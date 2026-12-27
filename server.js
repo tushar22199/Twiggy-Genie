@@ -4,7 +4,7 @@ import {createUser,login,auth,getProfile,updateProfile,cart,restaurants} from '.
 import {rpc} from './mcp.js';
 import {agent,history} from './agent.js';
 import {call} from './tools.js';
-const html=readFileSync(new URL('../public/index.html',import.meta.url));
+const html=readFileSync(new URL('./index.html',import.meta.url));
 const json=(res,status,obj)=>{res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(JSON.stringify(obj))};
 const bearer=req=>{let m=/^Bearer (\S+)$/i.exec(req.headers.authorization||'');return auth(m?.[1])};
 async function body(req){let s='';for await(let b of req){s+=b;if(s.length>100000)throw Error('Request too large')}return s?JSON.parse(s):{}}
